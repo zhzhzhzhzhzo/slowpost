@@ -12,25 +12,33 @@
 
 > 12.8 日对象备战四级不跟我打视频，故有此想法。
 
-## 实机界面预览
+## 实机界面
 
-| 白天模式 · 联系人列表 | 黑夜模式 · 联系人列表 | 聊天与时间戳 |
+截图来自 Windows 桌面版。联系人使用海莺，聊天内容为演示数据。
+
+| 白天模式 | 夜间模式 | 聊天 | 选择消息 |
+| :---: | :---: | :---: | :---: |
+| ![白天模式](docs/screenshots/github-v021/gh-home.png) | ![夜间模式](docs/screenshots/github-v021/gh-dark.png) | ![聊天](docs/screenshots/github-v021/gh-chat.png) | ![选择消息](docs/screenshots/github-v021/gh-select.png) |
+
+| 选择字体 | 选择配文 | 编辑文字 |
 | :---: | :---: | :---: |
-| ![白天模式联系人列表](docs/screenshots/01-home-light.png) | ![黑夜模式联系人列表](docs/screenshots/02-home-dark.png) | ![聊天与时间戳](docs/screenshots/03-chat-light.png) |
+| ![选择字体](docs/screenshots/github-v021/gh-fonts.png) | ![选择配文](docs/screenshots/github-v021/gh-scenes.png) | ![编辑文字](docs/screenshots/github-v021/gh-edit.png) |
 
-| 模板预览 · 小票 | 模板预览 · 车票 | 模板预览 · 传呼机 |
+### 七套模板的完整导出
+
+以下长图由桌面版实际导出，点击图片可查看原始尺寸。
+
+| 小票 | 胶囊 | 信笺 |
 | :---: | :---: | :---: |
-| ![小票模板预览](docs/screenshots/04-export-receipt.png) | ![车票模板预览](docs/screenshots/05-export-ticket.png) | ![传呼机模板预览](docs/screenshots/06-export-pager.png) |
+| [![小票完整导出](docs/screenshots/github-v021/receipt.png)](docs/screenshots/github-v021/receipt.png) | [![胶囊完整导出](docs/screenshots/github-v021/bubbles.png)](docs/screenshots/github-v021/bubbles.png) | [![信笺完整导出](docs/screenshots/github-v021/postmark.png)](docs/screenshots/github-v021/postmark.png) |
 
-### 模板精修特写（v0.2.1 新版车票 & 传呼机）
+| 车票 | 传呼机 |
+| :---: | :---: |
+| [![车票完整导出](docs/screenshots/github-v021/ticket.png)](docs/screenshots/github-v021/ticket.png) | [![传呼机完整导出](docs/screenshots/github-v021/pager.png)](docs/screenshots/github-v021/pager.png) |
 
-![车票与传呼机精修特写](docs/screenshots/07-ticket-and-pager.png)
-
-### 七套模板一览
-
-![七套模板一览](docs/screenshots/08-seven-templates.png)
-
-> 注：一览图展示七种排版结构；v0.2.1 的传呼机已升级为上方特写中的米白复古机身。
+| 胶片 | 台历 |
+| :---: | :---: |
+| [![胶片完整导出](docs/screenshots/github-v021/film.png)](docs/screenshots/github-v021/film.png) | [![台历完整导出](docs/screenshots/github-v021/calendar.png)](docs/screenshots/github-v021/calendar.png) |
 
 ## 简单的使用方法
 
