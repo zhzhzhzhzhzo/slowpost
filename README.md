@@ -22,6 +22,16 @@
 | :---: | :---: | :---: |
 | ![小票模板预览](docs/screenshots/04-export-receipt.png) | ![车票模板预览](docs/screenshots/05-export-ticket.png) | ![传呼机模板预览](docs/screenshots/06-export-pager.png) |
 
+### 模板精修特写（v0.2.1 新版车票 & 传呼机）
+
+![车票与传呼机精修特写](docs/screenshots/07-ticket-and-pager.png)
+
+### 七套模板一览
+
+![七套模板一览](docs/screenshots/08-seven-templates.png)
+
+> 注：一览图展示七种排版结构；v0.2.1 的传呼机已升级为上方特写中的米白复古机身。
+
 ## 简单的使用方法
 
 闲话少说，接下来说说简单的使用方法。
