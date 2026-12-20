@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN" data-mode="day">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#F6F6F4" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <title>慢递 · 思念切片</title>
+    <link rel="preload" href="/fonts/ibm-plex-mono-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+      try {
+        if (localStorage.getItem('mandi.slot01.mode.v3') === 'night') {
+          document.documentElement.dataset.mode = 'night'
+          document.querySelector('meta[name="theme-color"]').content = '#1B1C1F'
+        }
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
